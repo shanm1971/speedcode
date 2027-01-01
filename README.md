@@ -16,17 +16,15 @@ Package: `com.shannon.slowdowndetector`
 
 This is a snapshot of current conditions, not a benchmark and not a guarantee of the cause.
 
-## Download the APK from GitHub Actions
+## Get the APK
 
-You do not need Android Studio to install the app.
+There is no automatic APK build on GitHub yet, so build the APK yourself with Android Studio (below) or from the command line:
 
-1. Open the repository on GitHub and go to the **Actions** tab.
-2. Open the latest **Build debug APK** run that finished successfully.
-3. Under **Artifacts**, download **slowdown-detector-debug-apk**.
-4. Unzip it to get `app-debug.apk`.
-5. Copy the APK to the phone and open it. Allow installs from that source if Android asks.
+```
+./gradlew assembleDebug
+```
 
-The workflow runs `./gradlew testDebugUnitTest assembleDebug` on every push to `main`.
+The APK is written to `app/build/outputs/apk/debug/app-debug.apk`. Copy it to the phone and open it. Allow installs from that source if Android asks.
 
 ## Build in Android Studio
 
